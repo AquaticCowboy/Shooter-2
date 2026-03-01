@@ -142,5 +142,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d035c5df46c31bd47ac1f2f16846e115, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  lifespan: 0.4
+  lifespan: 0.7
   laserSpeed: 5

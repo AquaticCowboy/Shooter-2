@@ -151,7 +151,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2c078d3cb04342f48861569fa210150e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerLogic
-  MoveSpeed: 3
+  MoveSpeed: 5
   laser: {fileID: 6111476853521450762, guid: 8361c99309ba7884a951bf49d2da3a6c, type: 3}
 --- !u!60 &52442458
 PolygonCollider2D:
@@ -343,6 +343,7 @@ MonoBehaviour:
   GameOverText: {fileID: 1558864966}
   ResetButtonText: {fileID: 896972647}
   ScoreBox: {fileID: 493422484}
+  Spawner: {fileID: 313432128}
 --- !u!4 &308533394
 Transform:
   m_ObjectHideFlags: 0
@@ -387,6 +388,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c8dfe35b760256d4b94f060be855a037, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemySpawner
+  spawnRate: 2.5
+  Meteor: {fileID: 1747127278856766745, guid: b3cb8460be307e54a909bb2ea6ea3320, type: 3}
+  gate: 1
 --- !u!4 &313432129
 Transform:
   m_ObjectHideFlags: 0
@@ -1145,7 +1149,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1332588721}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 308533393}
+        m_TargetAssemblyTypeName: GameManager, Assembly-CSharp
+        m_MethodName: SetGame
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1332588721
 MonoBehaviour:
   m_ObjectHideFlags: 0
