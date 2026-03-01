@@ -15,5 +15,12 @@ public class PlayerLogic : MonoBehaviour
     {
         float input = Input.GetAxis("Horizontal");
         transform.Translate(Vector3.right * input * MoveSpeed * Time.deltaTime);
+
+        if (Input.GetKeyDown(KeyCode.Space))
+        {
+            Instantiate(laser, transform.position, Quaternion.identity);
+        }
     }
+
+    
 }
